@@ -1,76 +1,45 @@
-<h1 align="center">Hi 👋, I'm Ayman</h1>
-<h3 align="center">A passionate DevOps, Cloud, and Software Engineer from Morocco</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ayman1902&label=Profile%20views&color=0e75b6&style=flat" alt="ayman1902" /> </p>
-📫 How to reach me: aymanbelhajpro@gmail.com
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ayman-belhaj-23b949211" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Ayman Belhaj" height="30" width="40" /></a>
-<a href="https://instagram.com/ayman.bell" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ayman.bell" height="30" width="40" /></a>
-</p>
-<h3 align="left">Languages and Tools:</h3>
+# Ayman Belhaj
 
-<h4>Development:</h4>
-<p align="left">
-  <a href="https://www.java.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> 
-  </a> 
-  <a href="https://spring.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="spring" width="40" height="40"/> 
-  </a>
-  <a href="https://angular.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="angular" width="40" height="40"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-  </a> 
-</p>
+**Cloud & DevOps engineer.** I build cloud infrastructure with Terraform, and pipelines that check security before anything reaches production.
 
-<h4>DevOps:</h4>
-<p align="left">
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> 
-  </a>
-  <a href="https://kubernetes.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="kubernetes" width="40" height="40"/>
-  </a> 
-  <a href="https://www.jenkins.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" alt="jenkins" width="40" height="40"/> 
-  </a>
-  <a href="https://www.terraform.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="terraform" width="40" height="40"/> 
-  </a>
-  <a href="https://www.ansible.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ansible/ansible-original.svg" alt="ansible" width="40" height="40"/> 
-  </a>
-  <a href="https://grafana.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" alt="grafana" width="40" height="40"/>
-  </a>
-  <a href="https://prometheus.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg" alt="prometheus" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-  </a>
-  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github actions" width="40" height="40"/>
-  </a>
-</p>
+📍 Île-de-France, open to moving anywhere in France · 🎯 Open to permanent roles in Cloud, DevOps, DevSecOps and Platform engineering
 
-<h4>Cloud:</h4>
-<p align="left">
-  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> 
-  </a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=netlify&logoColor=white)](https://ayman-belhaj.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/belhaj-ayman)
+[![Certifications](https://img.shields.io/badge/Certifications-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/ayman-belhaj)
+[![Email](https://img.shields.io/badge/Email-B91C1C?style=flat-square&logo=gmail&logoColor=white)](mailto:aymanbelhajric@gmail.com)
 
-<h4>Data:</h4>
-<p align="left">
-  <a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powerbi/powerbi-original.svg" alt="powerbi" width="40" height="40"/>
-  </a>
-</p>
+## What I have worked on
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ayman1902&show_icons=true&locale=en&layout=compact" alt="ayman1902" /></p>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ayman1902&show_icons=true&locale=en" alt="ayman1902" /></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ayman1902&" alt="ayman1902" /></p>
+- **Polycea, Paris (2026).** Secured the outgoing traffic of a payment platform on GCP: Squid proxies, firewall rules, Terraform and Terragrunt across 4 environments. All HTTP/HTTPS traffic filtered and logged, with no service interruption.
+- **Orange Business, Rabat (2025).** Added Gitleaks, Trivy, SonarQube and a Docker linter to CI/CD pipelines shared by 15+ projects, with findings gathered in DefectDojo. Moved 500+ secrets to HashiCorp Vault.
+- **4D, Rabat (2024).** Built an expense app with Angular, Spring Boot and AWS Textract, deployed on EKS with Terraform, Helm and Jenkins.
+
+## Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [WordPress on EKS with GitOps](https://ayman-belhaj.netlify.app/projects) | Runs WordPress across 2 availability zones, with a reviewed plan before each change | Terraform, Helm, Argo CD, GitLab CI/CD, Prometheus, Grafana |
+| [EC2 scheduler](https://github.com/ayman1902/EC2-Nightly-Automated-Shutdown) | Stops servers at night to cut costs, and sends a notification | Terraform, Lambda, EventBridge, SNS, Python |
+| [GitHub monitoring](https://github.com/ayman1902/grafana-github-monitoring) | Shows a repository's activity in Grafana | Terraform, Ansible, AWS EC2 |
+| Serverless document reader: [infrastructure](https://github.com/ayman1902/textract-infrastructure), [interface](https://github.com/ayman1902/textract-frontend) | Extracts text from documents | Textract, Lambda, API Gateway, S3, CloudFront, Terraform, React |
+
+## Tools
+
+| | |
+|---|---|
+| **Cloud and infrastructure** | AWS, GCP, Azure, Terraform, Terragrunt, Ansible, Packer |
+| **Containers and delivery** | Docker, Kubernetes, Helm, Argo CD, GitLab CI/CD, Jenkins |
+| **Security** | Vault, Trivy, Gitleaks, SonarQube, Snyk, Bandit |
+| **Monitoring** | Prometheus, Grafana, Elasticsearch, Logstash, Kibana |
+| **Development** | Python, Java, Spring Boot, JavaScript, Angular, React |
+
+## Certifications and education
+
+- AWS Certified Solutions Architect – Associate
+- HashiCorp Certified: Terraform Associate
+- AWS Certified Cloud Practitioner
+- MSc in Computer Science (MoSIG), Grenoble INP – Ensimag, 2026
+- Engineering degree in Computer Science, École Mohammadia d'Ingénieurs, 2025
+
+Languages: French, English, Arabic
